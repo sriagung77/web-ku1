@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab 1: HTML Dasar | Pemrograman Web - Skill-Up Academy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* CSS Tambahan untuk Halaman Bab */
+        .content-layout { display: flex; max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+        .sidebar { width: 300px; padding-right: 20px; border-right: 1px solid #ddd; }
+        .main-content { flex-grow: 1; padding-left: 40px; }
+        .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; background: #000; margin-bottom: 20px; }
+        .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+        .action-buttons a { display: inline-block; background-color: #ff9900; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-right: 15px; }
+        .quiz-section { background-color: #fff; padding: 25px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); margin-top: 30px; }
+    </style>
+</head>
+<body>
+    <header>
+        </header>
+
+    <div class="content-layout">
+        <aside class="sidebar">
+            <h3><i class="fas fa-list-alt"></i> Daftar Bab: Pemrograman Web</h3>
+            <ul>
+                <li><a href="#" style="font-weight: bold; color: #004d99;">✓ Bab 1: HTML Dasar</a></li>
+                <li><a href="#">Bab 2: CSS Layouting</a></li>
+                <li><a href="#">Bab 3: JavaScript Interaktif</a></li>
+                </ul>
+        </aside>
+
+        <main class="main-content">
+            <h1>Bab 1: Struktur Dasar HTML 5</h1>
+            <p class="teacher-info">Oleh: [Nama Anda], Guru Pengampu</p>
+
+            <hr>
+
+            <h2>1. Video Penjelasan Konsep Kunci</h2>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/YOUR_YOUTUBE_EMBED_CODE" 
+                        frameborder="0" allowfullscreen></iframe>
+            </div>
+            
+            <p>Tonton video di atas untuk memahami dasar-dasar tag struktur HTML dan *semantic elements*.</p>
+
+            <div class="action-buttons">
+                <a href="infografis/bab1_html.pdf" download><i class="fas fa-download"></i> Unduh Infografis Rangkuman</a>
+                <a href="#kuis"><i class="fas fa-edit"></i> Lanjut ke Uji Pemahaman</a>
+            </div>
+
+            <hr>
+
+            <h2>2. Teks Materi Tambahan (Toggle Interaktif)</h2>
+            <details>
+                <summary>Klik untuk melihat contoh kode dasar HTML</summary>
+                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="id"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Halaman Saya&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Halo Dunia&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+                </code></pre>
+            </details>
+            
+            <hr>
+
+            <section id="kuis" class="quiz-section">
+                <h2>3. Uji Pemahaman Singkat (Kuis)</h2>
+                <form id="quizForm">
+                    <p>1. Tag HTML apa yang digunakan untuk mendefinisikan bagian utama konten?</p>
+                    <label><input type="radio" name="q1" value="A"> A. &lt;head&gt;</label><br>
+                    <label><input type="radio" name="q1" value="B"> B. &lt;title&gt;</label><br>
+                    <label><input type="radio" name="q1" value="C"> C. &lt;body&gt;</label><br>
+                    
+                    <button type="submit">Cek Jawaban</button>
+                    <p id="feedback" style="margin-top: 10px; font-weight: bold;"></p>
+                </form>
+            </section>
+            
+            <hr>
+
+            <section id="diskusi">
+                <h2>4. Diskusi Bab 1</h2>
+                <p>Ada pertanyaan? Silakan ajukan di sini. (Membutuhkan *backend* atau *plugin* komentar)</p>
+                </section>
+
+        </main>
+    </div>
+
+    <footer>
+        </footer>
+
+    <script>
+        document.getElementById('quizForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const answer = document.querySelector('input[name="q1"]:checked')?.value;
+            const feedback = document.getElementById('feedback');
+            
+            if (answer === 'C') {
+                feedback.textContent = "Jawaban Tepat! Bagus!";
+                feedback.style.color = "green";
+            } else {
+                feedback.textContent = "Jawaban Salah. Coba tonton ulang video penjelasannya.";
+                feedback.style.color = "red";
+            }
+        });
+    </script>
+</body>
+</html>
